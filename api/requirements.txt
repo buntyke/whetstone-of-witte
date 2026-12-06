@@ -1,0 +1,8 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+psycopg[binary,pool]==3.2.3
+sympy==1.13.3
+latex2sympy2_extended==1.10.1
+pytest==8.3.4
+alembic==1.14.0
+SQLAlchemy==2.0.36
