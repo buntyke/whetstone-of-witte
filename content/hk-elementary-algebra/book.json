@@ -1,0 +1,14 @@
+{
+  "slug": "hk-elementary-algebra",
+  "title": "Elementary Algebra for Schools",
+  "author": "H. S. Hall & S. R. Knight",
+  "year": 1900,
+  "pdf_file": "261206_ElementaryAlgebraForSchools.pdf",
+  "pdf_page_offset": 10,
+  "chapters": [
+    {"seq": 1, "numeral": "I", "title": "Definitions. Substitutions", "page_from": 1, "page_to": 8},
+    {"seq": 2, "numeral": "II", "title": "Negative Quantities. Addition of Like Terms", "page_from": 9, "page_to": 12},
+    {"seq": 3, "numeral": "III", "title": "Simple Brackets. Addition", "page_from": 13, "page_to": 19},
+    {"seq": 4, "numeral": "IV", "title": "Subtraction", "page_from": 20, "page_to": 24}
+  ]
+}

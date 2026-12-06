@@ -1,0 +1,343 @@
+{
+ "seq": 2,
+ "theory": [
+  {
+   "kind": "note",
+   "title": "Additive and subtractive quantities",
+   "body": "In his arithmetical work the student has been accustomed to deal with numerical quantities connected by the signs $+$ and $-$; and in finding the value of an expression such as $1\\tfrac{3}{4}+7\\tfrac{2}{3}-3\\tfrac{1}{8}+6-4\\tfrac{1}{5}$ he understands that the quantities to which the sign $+$ is prefixed are *additive*, and those to which the sign $-$ is prefixed are *subtractive*, while the first quantity, $1\\tfrac{3}{4}$, to which no sign is prefixed, is counted among the additive terms. The same notions prevail in Algebra; thus in using the expression $7a+3b-4c-2d$ we understand the symbols $7a$ and $3b$ to represent additive quantities, while $4c$ and $2d$ are subtractive.",
+   "ref": "Art. 16, p. 9",
+   "skill": "Signed quantities",
+   "modern": "The sign in front of a term says how it acts: $+$ adds it (additive), $-$ takes it away (subtractive).\n\n- A term with no sign, usually the first, counts as $+$.\n- This works the same with letters as with numbers.\n\n**Example.** In $7a+3b-4c-2d$, the terms $7a$ and $3b$ are additive; $4c$ and $2d$ are subtractive."
+  },
+  {
+   "kind": "definition",
+   "title": "Positive and negative quantities",
+   "body": "In Arithmetic the sum of the additive terms is always greater than the sum of the subtractive terms; if the reverse were the case the result would have no arithmetical meaning. In Algebra, however, not only may the sum of the subtractive terms exceed that of the additive, but a subtractive term may stand alone, and yet have a meaning quite intelligible.\n\nHence all algebraical quantities may be divided into **positive quantities** and **negative quantities**, according as they are expressed with the sign $+$ or the sign $-$; and this is quite irrespective of any actual process of addition and subtraction.\n\nThis idea may be made clearer by one or two simple illustrations.\n\n(i) Suppose a man were to gain £100 and then lose £70, his total *gain* would be £30. But if he first gains £70 and then loses £100 the result of his trading is a *loss* of £30.\n\nThe corresponding algebraical statements would be\n$$\\pounds 100-\\pounds 70=+\\pounds 30,\\qquad \\pounds 70-\\pounds 100=-\\pounds 30,$$\nand the negative quantity in the second case is interpreted as a *debt*, that is, a sum of money opposite in character to the positive quantity, or *gain*, in the first case; in fact it may be said to possess a subtractive quality which would produce its effect on other transactions, or perhaps wholly counterbalance a sum gained.\n\n(ii) Suppose a man starting from a given point were to walk along a straight road 100 yards forwards and then 70 yards backwards, his distance from the starting-point would be 30 yards. But if he first walks 70 yards forwards and then 100 yards backwards his distance from the starting-point would be 30 yards, but *on the opposite side of it*. As before we have\n$$100\\text{ yards}-70\\text{ yards}=+30\\text{ yards},\\qquad 70\\text{ yards}-100\\text{ yards}=-30\\text{ yards}.$$\nIn each of these cases the man's *absolute distance* from the starting point is the same; but by taking the positive and negative signs into account, we see that $-30$ is a distance from the starting point *equal in magnitude but opposite in direction* to the distance represented by $+30$. Thus the negative sign may here be taken as indicating *a reversal of direction*.\n\nMany other illustrations might be chosen; but it will be sufficient here to remind the student that a subtractive quantity is always opposite in character to an additive quantity of equal *absolute value*. In other words *subtraction is the reverse of addition.*",
+   "ref": "Art. 17, pp. 9–10",
+   "skill": "Signed quantities",
+   "modern": "Algebra lets the subtractive part be bigger, or stand alone: the result is a **negative quantity**, the opposite of a positive one of the same size.\n\n- Positive and negative describe the sign of a quantity, not an operation being done.\n- Think gain vs debt, or steps forward vs steps backward.\n- $-30$ has the same size (**absolute value**) as $+30$ but points the other way.\n- Subtraction is the reverse of addition.\n\n**Example.** Gain $\\pounds 70$, then lose $\\pounds 100$: $\\pounds 70-\\pounds 100=-\\pounds 30$, a loss of $\\pounds 30$.",
+   "widget": {
+    "type": "numberline",
+    "unit": "",
+    "terms": [
+     7,
+     -10,
+     4,
+     -6
+    ],
+    "caption": "Gain 7, lose 10, gain 4, lose 6: each + steps right, each − steps left. Ending at −5 means a net loss of 5."
+   }
+  },
+  {
+   "kind": "definition",
+   "title": "Like and unlike terms",
+   "body": "**Definition.** When terms do not differ, or when they differ only in their numerical coefficients, they are called **like**, otherwise they are called **unlike**. Thus $3a$, $7a$; $5a^2b$, $2a^2b$; $3a^3b^2$, $-4a^3b^2$ are pairs of like terms; and $4a$, $3b$; $7a^2$, $9a^2b$ are pairs of unlike terms. In the present chapter we shall only consider the addition of like terms.",
+   "ref": "Art. 18, p. 10",
+   "skill": "Like terms",
+   "modern": "**Like terms** have exactly the same letters with the same indices; only the number in front (the coefficient) may differ.\n\n- Like: $3a$ and $7a$; $5a^2b$ and $2a^2b$; $3a^3b^2$ and $-4a^3b^2$.\n- Unlike: $4a$ and $3b$ (different letters); $7a^2$ and $9a^2b$ (different letter sets).\n- Only like terms can be added into a single term.\n\n**Example.** In $5x^2y+2xy^2-x^2y$, the like terms are $5x^2y$ and $-x^2y$."
+  },
+  {
+   "kind": "rule",
+   "title": "Rules I and II: adding like terms",
+   "body": "The Rules for adding like terms are\n\n**Rule I.** *The sum of a number of like terms is a like term.*\n\n**Rule II.** *If all the terms are positive, add the coefficients.*\n\n*Example.* Find the value of $8a+5a$.\n\nHere we have to increase 8 like things by 5 like things of the same kind, and the aggregate is 13 of such things; for instance, $8\\text{ lbs.}+5\\text{ lbs.}=13\\text{ lbs.}$\n\nHence also, $8a+5a=13a$.\n\nSimilarly, $8a+5a+a+2a+6a=22a$.",
+   "ref": "Art. 18, p. 10",
+   "skill": "Adding like terms",
+   "modern": "Like terms add up to a single like term: add the coefficients and keep the letters.\n\n- Rule I: the sum of like terms is a like term.\n- Rule II: if all terms are positive, add the coefficients.\n- A term written with no number, like $a$, has coefficient 1.\n\n**Example.** $8a+5a=13a$, just as $8\\text{ lb}+5\\text{ lb}=13\\text{ lb}$. Also $8a+5a+a+2a+6a=22a$."
+  },
+  {
+   "kind": "rule",
+   "title": "Rule III: all terms negative",
+   "body": "**Rule III.** *If all the terms are negative, add the coefficients numerically and prefix the minus sign to the sum.*\n\n*Example.* To find the sum of $-3x$, $-5x$, $-7x$, $-x$.\n\nHere the word *sum* indicates the aggregate of 4 subtractive quantities of like character. In other words, we have to *take away* successively 3, 5, 7, 1 like things, and the result is the same as taking away $3+5+7+1$ such things in the aggregate.\n\nThus the sum of $-3x$, $-5x$, $-7x$, $-x$ is $-16x$.",
+   "ref": "Art. 18, p. 11",
+   "skill": "Adding like terms",
+   "modern": "If every like term is negative, add the coefficients as plain numbers and put a minus sign in front.\n\n- Rule III: each negative term takes away; taking away several times is taking away the total.\n- The letters stay the same.\n\n**Example.** The sum of $-3x$, $-5x$, $-7x$, $-x$ is $-(3+5+7+1)x=-16x$."
+  },
+  {
+   "kind": "rule",
+   "title": "Rule IV: terms of different signs",
+   "body": "**Rule IV.** *If the terms are not all of the same sign, add together separately the coefficients of all the positive terms and the coefficients of all the negative terms; the difference of these two results, preceded by the sign of the greater, will give the coefficient of the sum required.*\n\n*Example 1.* The sum of $17x$ and $-8x$ is $9x$, for the difference of 17 and 8 is 9, and the greater is positive.\n\n*Example 2.* To find the sum of $8a$, $-9a$, $-a$, $3a$, $4a$, $-11a$, $a$.\n\nThe sum of the coefficients of the positive terms is 16.\n\nThe sum of the coefficients of the negative terms is 21.\n\nThe difference of these is 5, and the sign of the greater is negative; hence the required sum is $-5a$.\n\nWe need not, however, adhere strictly to this rule, for the terms may be added or subtracted in the order we find most convenient.\n\nThis process is called **collecting terms.**",
+   "ref": "Art. 18, p. 11",
+   "skill": "Adding like terms",
+   "modern": "When like terms have mixed signs, total the positives and the negatives separately, then take the difference.\n\n- Rule IV: add the positive coefficients; add the negative coefficients (as plain numbers).\n- Subtract the smaller total from the larger.\n- The answer takes the sign of the larger total.\n- You may also combine terms in any convenient order (**collecting terms**).\n- Compare the positive total with the negative total.\n- The bigger one decides the sign of the answer.\n- Combining in any convenient order is called **collecting terms**.\n\n**Example.** $8a-9a-a+3a+4a-11a+a$: positives $16$, negatives $21$; difference $5$, larger is negative, so the sum is $-5a$.\n\n**Another example.** $17x$ and $-8x$ sum to $9x$, because $17-8=9$ and the larger is positive.",
+   "widget": {
+    "type": "numberline",
+    "unit": "a",
+    "terms": [
+     8,
+     -9,
+     -1,
+     3,
+     4,
+     -11
+    ],
+    "caption": "8a − 9a − a + 3a + 4a − 11a: positives total 15, negatives 21, so you stop at −6a."
+   }
+  },
+  {
+   "kind": "definition",
+   "title": "Algebraical sum",
+   "body": "When quantities are connected by the signs $+$ and $-$, the resulting expression is called their **algebraical sum.**\n\nThus $11a-27a+13a=-3a$ states that the algebraical sum of $11a$, $-27a$, $13a$ is equal to $-3a$.\n\n*Example.* Find the algebraical sum of $\\frac{2}{3}a$, $3a$, $-\\frac{1}{6}a$, $-2a$.\n$$\\text{The sum}=3\\tfrac{2}{3}a-2\\tfrac{1}{6}a=1\\tfrac{1}{2}a=\\frac{3}{2}a.$$\n**Note.** The sum of two quantities numerically equal but with opposite signs is zero. Thus the sum of $5a$ and $-5a$ is 0.",
+   "ref": "Art. 19, p. 11",
+   "skill": "Algebraical sum",
+   "modern": "Any set of quantities joined by $+$ and $-$ is their **algebraical sum**, whatever the signs.\n\n- \"Sum\" in algebra includes negative terms; the result can be negative.\n- Fractional coefficients add like ordinary fractions.\n- Two terms of equal size and opposite sign cancel to 0.\n\n**Example.** $11a-27a+13a=-3a$. And $\\tfrac{2}{3}a+3a-\\tfrac{1}{6}a-2a=3\\tfrac{2}{3}a-2\\tfrac{1}{6}a=\\tfrac{3}{2}a$."
+  }
+ ],
+ "sets": [
+  {
+   "label": "Examples II. (1–16)",
+   "instruction": "Find the sum of",
+   "given": null,
+   "kind": "expr",
+   "exercises": [
+    {
+     "label": "1",
+     "prompt": "$5a,\\ 7a,\\ 11a,\\ a,\\ 23a$",
+     "answer": "47a",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "2",
+     "prompt": "$4x,\\ x,\\ 3x,\\ 7x,\\ 9x$",
+     "answer": "24x",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "3",
+     "prompt": "$7b,\\ 10b,\\ 11b,\\ 9b,\\ 2b$",
+     "answer": "39b",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "4",
+     "prompt": "$6c,\\ 8c,\\ 2c,\\ 15c,\\ 19c,\\ 100c,\\ c$",
+     "answer": "151c",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "5",
+     "prompt": "$-3x,\\ -5x,\\ -11x,\\ -7x$",
+     "answer": "-26x",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "6",
+     "prompt": "$-5b,\\ -6b,\\ -11b,\\ -18b$",
+     "answer": "-40b",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "7",
+     "prompt": "$-3y,\\ -7y,\\ -y,\\ -2y,\\ -4y$",
+     "answer": "-17y",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "8",
+     "prompt": "$-c,\\ -2c,\\ -50c,\\ -13c$",
+     "answer": "-66c",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "9",
+     "prompt": "$-11b,\\ -5b,\\ -3b,\\ -b$",
+     "answer": "-20b",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "10",
+     "prompt": "$5x,\\ -x,\\ -3x,\\ 2x,\\ -x$",
+     "answer": "2x",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "11",
+     "prompt": "$26y,\\ -11y,\\ -15y,\\ y,\\ -3y,\\ 2y$",
+     "answer": "0",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "12",
+     "prompt": "$5f,\\ -9f,\\ -3f,\\ 21f,\\ -30f$",
+     "answer": "-16f",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "13",
+     "prompt": "$2s,\\ -3s,\\ s,\\ -s,\\ -5s,\\ 5s$",
+     "answer": "-s",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "14",
+     "prompt": "$7y,\\ -11y,\\ 16y,\\ -3y,\\ -2y$",
+     "answer": "7y",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "15",
+     "prompt": "$5x,\\ -7x,\\ -2x,\\ 7x,\\ 2x,\\ -5x$",
+     "answer": "0",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "16",
+     "prompt": "$7ab,\\ -3ab,\\ -5ab,\\ 2ab,\\ ab$",
+     "answer": "2ab",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples II., p. 12"
+    }
+   ]
+  },
+  {
+   "label": "Examples II. (17–30)",
+   "instruction": "Find the value of",
+   "given": null,
+   "kind": "expr",
+   "exercises": [
+    {
+     "label": "17",
+     "prompt": "$-9x^2+11x^2+3x^2-4x^2$",
+     "answer": "x^2",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "18",
+     "prompt": "$3a^2x-18a^2x+a^2x$",
+     "answer": "-14a^2x",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "19",
+     "prompt": "$3a^3-7a^3-8a^3+2a^3-11a^3$",
+     "answer": "-21a^3",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "20",
+     "prompt": "$4x^3-5x^3-8x^3-7x^3$",
+     "answer": "-16x^3",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "21",
+     "prompt": "$4a^2b^2-a^2b^2-7a^2b^2+5a^2b^2-a^2b^2$",
+     "answer": "0",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "22",
+     "prompt": "$-9x^4-4x^4-12x^4+13x^4-7x^4$",
+     "answer": "-19x^4",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "23",
+     "prompt": "$7abcd-11abcd-41abcd+2abcd$",
+     "answer": "-43abcd",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "24",
+     "prompt": "$\\frac{1}{2}x-\\frac{1}{3}x+x+\\frac{2}{3}x$",
+     "answer": "\\frac{11}{6}x",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "25",
+     "prompt": "$\\frac{3}{2}a+\\frac{3}{5}a-\\frac{1}{2}a$",
+     "answer": "\\frac{8}{5}a",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "26",
+     "prompt": "$-5b+\\frac{1}{4}b-\\frac{3}{2}b+2b-\\frac{1}{2}b+\\frac{7}{4}b$",
+     "answer": "-3b",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "27",
+     "prompt": "$-\\frac{5}{3}x^2-2x^2-\\frac{2}{3}x^2+x^2+\\frac{1}{2}x^2+\\frac{11}{6}x^2$",
+     "answer": "-x^2",
+     "kind": "expr",
+     "difficulty": 3,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "28",
+     "prompt": "$-ab-\\frac{1}{2}ab-\\frac{1}{3}ab-\\frac{1}{4}ab-\\frac{1}{6}ab+ab+\\frac{5}{12}ab$",
+     "answer": "-\\frac{5}{6}ab",
+     "kind": "expr",
+     "difficulty": 3,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "29",
+     "prompt": "$\\frac{2}{3}x-\\frac{3}{4}x+\\frac{5}{6}x-2x+\\frac{11}{6}x-\\frac{1}{3}x+x$",
+     "answer": "\\frac{5}{4}x",
+     "kind": "expr",
+     "difficulty": 3,
+     "ref": "Examples II., p. 12"
+    },
+    {
+     "label": "30",
+     "prompt": "$-\\frac{5}{3}x^2-\\frac{3}{4}x^2-\\frac{4}{3}x^2-\\frac{1}{4}x^2-x^2$",
+     "answer": "-5x^2",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples II., p. 12"
+    }
+   ]
+  }
+ ]
+}

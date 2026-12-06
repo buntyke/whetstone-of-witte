@@ -1,0 +1,724 @@
+{
+ "seq": 4,
+ "theory": [
+  {
+   "kind": "rule",
+   "title": "Simplest cases of subtraction",
+   "body": "The simplest cases of Subtraction have already come under the head of addition of *like* terms, of which some are negative. [Art. 18.]\n$$\\text{Thus}\\qquad 5a-3a=2a,\\qquad 3a-7a=-4a,\\qquad -3a-6a=-9a.$$\nAlso, by the rule for removing brackets [Art. 22],\n$$3a-(-8a)=3a+8a=11a,$$\nand\n$$-3a-(-8a)=-3a+8a=5a.$$",
+   "ref": "Art. 26, p. 20",
+   "skill": "Subtraction",
+   "modern": "Subtracting like terms is adding like terms with signs; subtracting a negative term is adding it.\n\n- $5a-3a=2a$, $3a-7a=-4a$, $-3a-6a=-9a$.\n- Taking away a negative gives a positive: $-(-8a)=+8a$.\n- This follows from the minus-before-brackets rule.\n\n**Example.** $3a-(-8a)=3a+8a=11a$ and $-3a-(-8a)=-3a+8a=5a$."
+  },
+  {
+   "kind": "rule",
+   "title": "Subtraction of unlike terms",
+   "body": "The method is shewn in the following example.\n\n*Example.* Subtract $3a-2b-c$ from $4a-3b+5c$.\n$$\\begin{aligned}\\text{The difference}&=4a-3b+5c-(3a-2b-c)\\\\&=4a-3b+5c-3a+2b+c\\\\&=4a-3a-3b+2b+5c+c\\\\&=a-b+6c.\\end{aligned}$$\nThe expression to be subtracted is first enclosed in brackets with a minus sign prefixed, then on removal of the brackets the like terms are combined by the rules already explained in Art. 18.\n\nIt is, however, more convenient to arrange the work as follows, the signs of all the terms in the lower line being changed.\n$$\\begin{array}{lrrr}&4a&-3b&+5c\\\\&-3a&+2b&+c\\\\\\hline\\text{by addition,}&a&-b&+6c\\end{array}$$\nThe like terms are written in the same vertical column, and each column is treated separately.\n\n**Rule.** *Change the sign of every term in the expression to be subtracted, and add to the other expression.*\n\n**Note.** It is not necessary that in the expression to be subtracted the signs should be *actually* changed; the operation of changing signs ought to be performed mentally.\n\n*Example 1.* From $5x^2+xy$ take $2x^2+8xy-7y^2$.\n$$\\begin{array}{rrr}5x^2&+xy&\\\\2x^2&+8xy&-7y^2\\\\\\hline 3x^2&-7xy&+7y^2\\end{array}$$\nIn the first column we combine mentally $5x^2$ and $-2x^2$, the algebraic sum of which is $3x^2$. In the last column the sign of the term $-7y^2$ has to be changed before it is put down in the result.\n\n*Example 2.* Subtract $3x^2-2x$ from $1-x^3$.\n\nTerms containing different powers of the same letter being *unlike* must stand in different columns.\n$$\\begin{array}{rrrr}-x^3&&&+1\\\\&3x^2&-2x&\\\\\\hline -x^3&-3x^2&+2x&+1\\end{array}$$\nIn the first and last columns, as there is nothing to be subtracted, the terms are put down without change of sign. In the second and third columns each sign has to be changed.\n\nThe re-arrangement of terms in the first line is not *necessary*, but it is convenient, because it gives the result of subtraction in descending powers of $x$.",
+   "ref": "Art. 27, p. 20; Art. 27, p. 21",
+   "skill": "Subtraction",
+   "modern": "To subtract one expression from another, change the sign of every term being subtracted, then add.\n\n- Put the expression to be subtracted in brackets with a minus in front, then remove the brackets.\n- Trap: change **every** sign, not just the first.\n- In columns, change the signs of the bottom row in your head, then add.\n- \"Subtract $A$ from $B$\" means $B-A$.\n- Unlike terms, including different powers of one letter, go in different columns.\n- If nothing is being subtracted in a column, bring the top term down unchanged.\n- If only the bottom row has a term, bring it down with its sign changed.\n\n**Example.** Subtract $3a-2b-c$ from $4a-3b+5c$:\n$$4a-3b+5c-3a+2b+c=a-b+6c.$$\n\n**Another example.** From $5x^2+xy$ take $2x^2+8xy-7y^2$:\n$$\\begin{array}{rrr}5x^2&+xy&\\\\2x^2&+8xy&-7y^2\\\\\\hline 3x^2&-7xy&+7y^2\\end{array}$$",
+   "widget": {
+    "type": "substitute",
+    "vars": {
+     "a": {
+      "min": -5,
+      "max": 5,
+      "step": 1,
+      "value": 2
+     },
+     "b": {
+      "min": -5,
+      "max": 5,
+      "step": 1,
+      "value": 1
+     },
+     "c": {
+      "min": -5,
+      "max": 5,
+      "step": 1,
+      "value": 3
+     }
+    },
+    "exprs": [
+     {
+      "tex": "(4a-3b+5c)-(3a-2b-c)",
+      "js": "(4*a-3*b+5*c)-(3*a-2*b-c)"
+     },
+     {
+      "tex": "a-b+6c",
+      "js": "a-b+6*c"
+     },
+     {
+      "tex": "a-5b+4c",
+      "js": "a-5*b+4*c"
+     }
+    ],
+    "caption": "The true difference always equals a − b + 6c. The answer a − 5b + 4c (signs not changed) only matches by luck."
+   }
+  }
+ ],
+ "sets": [
+  {
+   "label": "Examples IV. a. (1–10)",
+   "instruction": "Subtract",
+   "given": null,
+   "kind": "expr",
+   "exercises": [
+    {
+     "label": "1",
+     "prompt": "$4a-3b+c$ from $2a-3b-c$",
+     "answer": "-2a-2c",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "2",
+     "prompt": "$a-3b+5c$ from $4a-8b+c$",
+     "answer": "3a-5b-4c",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "3",
+     "prompt": "$2x-8y+z$ from $15x+10y-18z$",
+     "answer": "13x+18y-19z",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "4",
+     "prompt": "$15a-27b+8c$ from $10a+3b+4c$",
+     "answer": "-5a+30b-4c",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "5",
+     "prompt": "$-10x-14y+15z$ from $x-y-z$",
+     "answer": "11x+13y-16z",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "6",
+     "prompt": "$-11ab+6cd$ from $-10bc+ab-4cd$",
+     "answer": "12ab-10bc-10cd",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "7",
+     "prompt": "$4a-3b+15c$ from $25a-16b-18c$",
+     "answer": "21a-13b-33c",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "8",
+     "prompt": "$-16x-18y-15z$ from $-5x+8y+7z$",
+     "answer": "11x+26y+22z",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "9",
+     "prompt": "$ab+cd-ac-bd$ from $ab+cd+ac+bd$",
+     "answer": "2ac+2bd",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "10",
+     "prompt": "$-ab+cd-ac+bd$ from $ab-cd+ac-bd$",
+     "answer": "2ab-2cd+2ac-2bd",
+     "kind": "expr",
+     "difficulty": 3,
+     "ref": "Examples IV. a., p. 21"
+    }
+   ]
+  },
+  {
+   "label": "Examples IV. a. (11–20)",
+   "instruction": "From",
+   "given": null,
+   "kind": "expr",
+   "exercises": [
+    {
+     "label": "11",
+     "prompt": "$3ab+5cd-4ac-6bd$ take $3ab+6cd-3ac-5bd$",
+     "answer": "-cd-ac-bd",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "12",
+     "prompt": "$yz-zx+xy$ take $-xy+yz-zx$",
+     "answer": "2xy",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "13",
+     "prompt": "$-2x^3-x^2-3x+2$ take $x^3-x+1$",
+     "answer": "-3x^3-x^2-2x+1",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "14",
+     "prompt": "$-8x^2y+15xy^2+10xyz$ take $4x^2y-6xy^2-5xyz$",
+     "answer": "-12x^2y+21xy^2+15xyz",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "15",
+     "prompt": "$\\frac{1}{2}a-b+\\frac{1}{3}c$ take $\\frac{1}{3}a+\\frac{1}{2}b-\\frac{1}{2}c$",
+     "answer": "\\frac{1}{6}a-\\frac{3}{2}b+\\frac{5}{6}c",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "16",
+     "prompt": "$\\frac{3}{4}x+y-z$ take $\\frac{1}{2}x-\\frac{1}{2}y-\\frac{1}{3}z$",
+     "answer": "\\frac{1}{4}x+\\frac{3}{2}y-\\frac{2}{3}z",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "17",
+     "prompt": "$-a-3b$ take $\\frac{3}{2}a+\\frac{1}{3}b-\\frac{1}{2}c$",
+     "answer": "-\\frac{5}{2}a-\\frac{10}{3}b+\\frac{1}{2}c",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "18",
+     "prompt": "$\\frac{1}{2}x-\\frac{3}{7}y+\\frac{1}{10}z$ take $-\\frac{1}{2}x+\\frac{4}{7}y-\\frac{1}{10}z$",
+     "answer": "x-y+\\frac{1}{5}z",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "19",
+     "prompt": "$-\\frac{2}{3}x-\\frac{3}{5}y-5z$ take $\\frac{2}{3}x-\\frac{3}{5}y-\\frac{11}{3}z$",
+     "answer": "-\\frac{4}{3}x-\\frac{4}{3}z",
+     "kind": "expr",
+     "difficulty": 3,
+     "ref": "Examples IV. a., p. 21"
+    },
+    {
+     "label": "20",
+     "prompt": "$-\\frac{1}{2}x+\\frac{2}{3}y-\\frac{1}{6}$ take $\\frac{1}{3}x-\\frac{3}{2}y-\\frac{1}{6}$",
+     "answer": "-\\frac{5}{6}x+\\frac{13}{6}y",
+     "kind": "expr",
+     "difficulty": 3,
+     "ref": "Examples IV. a., p. 21"
+    }
+   ]
+  },
+  {
+   "label": "Examples IV. b. (1–10)",
+   "instruction": "From",
+   "given": null,
+   "kind": "expr",
+   "exercises": [
+    {
+     "label": "1",
+     "prompt": "$3xy-5yz+8zx$ take $-4xy+2yz-10zx$",
+     "answer": "7xy-7yz+18xz",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "2",
+     "prompt": "$-8x^2y^2+15x^3y+13xy^3$ take $4x^2y^2+7x^3y-8xy^3$",
+     "answer": "-12x^2y^2+8x^3y+21xy^3",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "3",
+     "prompt": "$-8+6ab+a^2b^2$ take $4-3ab-5a^2b^2$",
+     "answer": "-12+9ab+6a^2b^2",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "4",
+     "prompt": "$a^2bc+b^2ca+c^2ab$ take $3a^2bc-5b^2ca-4c^2ab$",
+     "answer": "-2a^2bc+6b^2ca+5c^2ab",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "5",
+     "prompt": "$-7a^2b+8ab^2+cd$ take $5a^2b-7ab^2+6cd$",
+     "answer": "-12a^2b+15ab^2-5cd",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "6",
+     "prompt": "$-8x^2y+5xy^2-x^2y^2$ take $8x^2y-5xy^2+x^2y^2$",
+     "answer": "-16x^2y+10xy^2-2x^2y^2",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "7",
+     "prompt": "$10a^2b^2+15ab^2+8a^2b$ take $-10a^2b^2+15ab^2-8a^2b$",
+     "answer": "20a^2b^2+16a^2b",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "8",
+     "prompt": "$4x^2-3x+2$ take $-5x^2+6x-7$",
+     "answer": "9x^2-9x+9",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "9",
+     "prompt": "$x^3+11x^2+4$ take $8x^2-5x-3$",
+     "answer": "x^3+3x^2+5x+7",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "10",
+     "prompt": "$-8a^2x^2+5x^2+15$ take $9a^2x^2-8x^2-5$",
+     "answer": "-17a^2x^2+13x^2+20",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. b., p. 22"
+    }
+   ]
+  },
+  {
+   "label": "Examples IV. b. (11–20)",
+   "instruction": "Subtract",
+   "given": null,
+   "kind": "expr",
+   "exercises": [
+    {
+     "label": "11",
+     "prompt": "$x^3-x^2+x+1$ from $x^3+x^2-x+1$",
+     "answer": "2x^2-2x",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "12",
+     "prompt": "$3xy^2-3x^2y+x^3-y^3$ from $x^3+3x^2y+3xy^2+y^3$",
+     "answer": "6x^2y+2y^3",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "13",
+     "prompt": "$b^3+c^3-2abc$ from $a^3+b^3-3abc$",
+     "answer": "a^3-c^3-abc",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "14",
+     "prompt": "$7xy^2-y^3-3x^2y+5x^3$ from $8x^3+7x^2y-3xy^2-y^3$",
+     "answer": "3x^3+10x^2y-10xy^2",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "15",
+     "prompt": "$x^4+5+x-3x^3$ from $5x^4-8x^3-2x^2+7$",
+     "answer": "4x^4-5x^3-2x^2-x+2",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "16",
+     "prompt": "$a^3+b^3+c^3-3abc$ from $7abc-3a^3+5b^3-c^3$",
+     "answer": "-4a^3+4b^3-2c^3+10abc",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "17",
+     "prompt": "$1-x+x^5-x^4-x^3$ from $x^4-1+x-x^2$",
+     "answer": "-x^5+2x^4+x^3-x^2+2x-2",
+     "kind": "expr",
+     "difficulty": 3,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "18",
+     "prompt": "$7a^4-8a^2+3a^5+a$ from $a^2-5a^3-7+7a^5$",
+     "answer": "4a^5-7a^4-5a^3+9a^2-a-7",
+     "kind": "expr",
+     "difficulty": 3,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "19",
+     "prompt": "$10a^2b+8ab^2-8a^3b^3-b^4$ from $5a^2b-6ab^2-7a^3b^3$",
+     "answer": "-5a^2b-14ab^2+a^3b^3+b^4",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "20",
+     "prompt": "$a^3-b^3+8ab^2-7a^2b$ from $-8ab^2+15a^2b+b^3$",
+     "answer": "-a^3+22a^2b-16ab^2+2b^3",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. b., p. 22"
+    }
+   ]
+  },
+  {
+   "label": "Examples IV. b. (21–26)",
+   "instruction": "From",
+   "given": null,
+   "kind": "expr",
+   "exercises": [
+    {
+     "label": "21",
+     "prompt": "$\\frac{1}{2}x^2-\\frac{1}{3}xy-\\frac{3}{2}y^2$ take $-\\frac{3}{2}x^2+xy-y^2$",
+     "answer": "2x^2-\\frac{4}{3}xy-\\frac{1}{2}y^2",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "22",
+     "prompt": "$\\frac{2}{3}a^2-\\frac{5}{2}a-1$ take $-\\frac{2}{3}a^2+a-\\frac{1}{2}$",
+     "answer": "\\frac{4}{3}a^2-\\frac{7}{2}a-\\frac{1}{2}",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "23",
+     "prompt": "$\\frac{1}{3}x^2-\\frac{1}{2}x+\\frac{1}{6}$ take $\\frac{1}{3}x-1+\\frac{1}{2}x^2$",
+     "answer": "-\\frac{1}{6}x^2-\\frac{5}{6}x+\\frac{7}{6}",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "24",
+     "prompt": "$\\frac{3}{8}x^2-\\frac{2}{3}ax$ take $\\frac{1}{3}-\\frac{1}{4}x^2-\\frac{5}{6}ax$",
+     "answer": "\\frac{5}{8}x^2+\\frac{1}{6}ax-\\frac{1}{3}",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "25",
+     "prompt": "$\\frac{3}{4}x^3-\\frac{1}{3}xy^2-y^2$ take $\\frac{1}{2}x^2y-\\frac{5}{6}y^2-\\frac{1}{3}xy^2$",
+     "answer": "\\frac{3}{4}x^3-\\frac{1}{2}x^2y-\\frac{1}{6}y^2",
+     "kind": "expr",
+     "difficulty": 3,
+     "ref": "Examples IV. b., p. 22"
+    },
+    {
+     "label": "26",
+     "prompt": "$\\frac{1}{8}a^3-2ax^2-\\frac{1}{3}a^2x$ take $\\frac{1}{3}a^2x+\\frac{1}{4}a^3-\\frac{3}{2}ax^2$",
+     "answer": "-\\frac{1}{8}a^3-\\frac{2}{3}a^2x-\\frac{1}{2}ax^2",
+     "kind": "expr",
+     "difficulty": 3,
+     "ref": "Examples IV. b., p. 22"
+    }
+   ]
+  },
+  {
+   "label": "Miscellaneous Examples I.",
+   "instruction": null,
+   "given": null,
+   "kind": "expr",
+   "exercises": [
+    {
+     "label": "1",
+     "prompt": "Simplify (1) $4x-2x^2-(2x-3x^2)$; (2) $3a-4b-(3b+a)-(5a-8b)$.",
+     "answer": "2x+x^2, -3a+b",
+     "kind": "tuple",
+     "difficulty": 1,
+     "ref": "Miscellaneous Examples I., p. 23"
+    },
+    {
+     "label": "2",
+     "prompt": "To the sum of $2a-3b-2c$ and $2b-a+7c$ add the sum of $a-4c+7b$ and $c-6b$.",
+     "answer": "2a+2c",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 23"
+    },
+    {
+     "label": "3",
+     "prompt": "When $x=3$, $y=2$, $z=0$, find the value of (1) $x^2+\\frac{3}{2}y^3-xyz^3$; (2) $\\frac{1}{4}x^3y^4+\\frac{5z^2}{6}$.",
+     "answer": "21, 108",
+     "kind": "tuple",
+     "difficulty": 1,
+     "ref": "Miscellaneous Examples I., p. 23"
+    },
+    {
+     "label": "4",
+     "prompt": "Define *index*, *coefficient*. In the expressions $4x^2+3x$, $2x^3+x^2$, $x^2+7x$, find (1) the sum of the indices, (2) the sum of the coefficients.",
+     "answer": "11, 18",
+     "kind": "tuple",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 23"
+    },
+    {
+     "label": "5",
+     "prompt": "From $5x^3+3x-1$ take the sum of $2x-5+7x^2$ and $3x^2+4-2x^3+x$.",
+     "answer": "7x^3-10x^2",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 23"
+    },
+    {
+     "label": "6",
+     "prompt": "Subtract $3a-7a^3+5a^2$ from the sum of $2+8a^2-a^3$ and $2a^3-3a^2+a-2$.",
+     "answer": "8a^3-2a",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 23"
+    },
+    {
+     "label": "7",
+     "prompt": "Distinguish between *like* and *unlike* terms. Pick out the like terms in the expression $$a^3-3ab+b^2-2a^3-a^2+3b^2+5ab+7a^2.$$",
+     "answer": null,
+     "kind": "self_check",
+     "difficulty": 1,
+     "ref": "Miscellaneous Examples I., p. 23",
+     "note": "no answer in book"
+    },
+    {
+     "label": "8",
+     "prompt": "Write down in as many ways as possible the result of adding together $x$, $y$, and $z$.",
+     "answer": null,
+     "kind": "self_check",
+     "difficulty": 1,
+     "ref": "Miscellaneous Examples I., p. 23",
+     "note": "no answer in book"
+    },
+    {
+     "label": "9",
+     "prompt": "Subtract $5x^2+3x-1$ from $2x^3$, and add the result to $3x^2+3x-1$.",
+     "answer": "2x^3-2x^2",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 23"
+    },
+    {
+     "label": "10",
+     "prompt": "If the number of pounds I possess is represented by $+a$, what will $-a$ denote?",
+     "answer": null,
+     "kind": "self_check",
+     "difficulty": 1,
+     "ref": "Miscellaneous Examples I., p. 23",
+     "note": "no answer in book"
+    },
+    {
+     "label": "11",
+     "prompt": "Write down in algebraical symbols the result of diminishing $2a$ by the sum of $3b$ and $5c$.",
+     "answer": "2a-(3b+5c)",
+     "kind": "expr",
+     "difficulty": 1,
+     "ref": "Miscellaneous Examples I., p. 23"
+    },
+    {
+     "label": "12",
+     "prompt": "When $x=1$, $y=2$, $z=3$, find the value of the sum of $5x^2$, $-2x^3z$, $3y^4$. Also find the value of $2z^y-3y^x$.",
+     "answer": "47, 12",
+     "kind": "tuple",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 23"
+    },
+    {
+     "label": "13",
+     "prompt": "Add the sum of $2y-3y^2$ and $1-5y^3$ to the remainder left when $1-2y^2+y$ is subtracted from $5y^3$.",
+     "answer": "-y^2+y",
+     "kind": "expr",
+     "difficulty": 3,
+     "ref": "Miscellaneous Examples I., p. 23"
+    },
+    {
+     "label": "14",
+     "prompt": "Explain clearly why $x-(y-z)=x-y+z$.",
+     "answer": null,
+     "kind": "self_check",
+     "difficulty": 1,
+     "ref": "Miscellaneous Examples I., p. 23",
+     "note": "no answer in book"
+    },
+    {
+     "label": "15",
+     "prompt": "If $x=4$, $y=3$, $z=2$, $a=0$, find the value of $$3x^2-2yz-ax+5ax^2y.$$",
+     "answer": "36",
+     "kind": "numeric",
+     "difficulty": 1,
+     "ref": "Miscellaneous Examples I., p. 23"
+    },
+    {
+     "label": "16",
+     "prompt": "Simplify $2a-b-(3a-2b)+(2a-3b)-(a-2b)$.",
+     "answer": "0",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 23"
+    },
+    {
+     "label": "17",
+     "prompt": "Find the algebraical sum of the like terms in the expression $$5a^3-4a^2b+b^3+6a^3b+7ab^2-3a^2b+4ab^3+8a^2b.$$",
+     "answer": "a^2b",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 24"
+    },
+    {
+     "label": "18",
+     "prompt": "A boy works $x+y$ sums, of which only $y-2z$ are right; how many are wrong?",
+     "answer": "x+2z",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 24"
+    },
+    {
+     "label": "19",
+     "prompt": "In the expression $3a^3-7a^2b+b^4$, point out the highest power, the lowest power, the positive terms, and the coefficient of $a^2$.",
+     "answer": null,
+     "kind": "self_check",
+     "difficulty": 1,
+     "ref": "Miscellaneous Examples I., p. 24",
+     "note": "no answer in book"
+    },
+    {
+     "label": "20",
+     "prompt": "Take $x^2-y^2$ from $3xy-4y^2$, and add the remainder to the sum of $4xy-x^2-3y^2$ and $2x^2+6y^2$.",
+     "answer": "7xy",
+     "kind": "expr",
+     "difficulty": 3,
+     "ref": "Miscellaneous Examples I., p. 24"
+    },
+    {
+     "label": "21",
+     "prompt": "If $x=1$, $y=3$, $z=5$, $w=0$, find the value of $$\\sqrt{(3xy)}+\\sqrt{(5xz)}+\\sqrt{(3yw)}.$$",
+     "answer": "8",
+     "kind": "numeric",
+     "difficulty": 1,
+     "ref": "Miscellaneous Examples I., p. 24"
+    },
+    {
+     "label": "22",
+     "prompt": "What is the *degree* of a term in an algebraical expression? In the expression $4x^6-3x^5a^2+a^8$, what is the degree of the negative term?",
+     "answer": null,
+     "kind": "self_check",
+     "difficulty": 1,
+     "ref": "Miscellaneous Examples I., p. 24",
+     "note": "no answer in book"
+    },
+    {
+     "label": "23",
+     "prompt": "Find the sum of $5a-7b+c$ and $3b-9a$, and subtract the result from $c-4b$.",
+     "answer": "4a",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 24"
+    },
+    {
+     "label": "24",
+     "prompt": "If $x=3$, $y=4$, $p=8$, $q=10$, find the value of $$xyp+\\frac{2y}{p-y}+2q.$$",
+     "answer": "118",
+     "kind": "numeric",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 24"
+    },
+    {
+     "label": "25",
+     "prompt": "If $x$ represents the date 10 A.D. what will $-3x$ stand for?",
+     "answer": "30\\text{ B.C.}",
+     "kind": "text",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 24"
+    },
+    {
+     "label": "26",
+     "prompt": "Add together $3x^2-7x+5$ and $2x^3+5x-3$, and diminish the result by $3x^2+2$.",
+     "answer": "2x^3-2x",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 24"
+    },
+    {
+     "label": "27",
+     "prompt": "In the expression $$4a^2b^3-b^4+3a^3b^2+5b^5-ab^3x+2x^3ab+abx^4-a^2b^3,$$ point out which terms are *like*, and which are homogeneous. What is the degree of the expression?",
+     "answer": null,
+     "kind": "self_check",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 24",
+     "note": "no answer in book"
+    },
+    {
+     "label": "28",
+     "prompt": "Express in algebraical symbols the excess of the sum of $a$ and $b$ over $c$ diminished by $d$.",
+     "answer": "a+b-(c-d)",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 24"
+    },
+    {
+     "label": "29",
+     "prompt": "A man walks $2a-b$ miles due North from a fixed point O, and then walks a distance $3a+2b$ miles due South; what is his final position with regard to O?",
+     "answer": "a+b\\text{ miles south of O}",
+     "kind": "text",
+     "difficulty": 3,
+     "ref": "Miscellaneous Examples I., p. 24"
+    },
+    {
+     "label": "30",
+     "prompt": "What expression must be added to $5x^2-7x+2$ to produce $7x^2-1$?",
+     "answer": "2x^2+7x-3",
+     "kind": "expr",
+     "difficulty": 2,
+     "ref": "Miscellaneous Examples I., p. 24"
+    }
+   ]
+  }
+ ]
+}
